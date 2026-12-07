@@ -1,0 +1,26 @@
+/* Lantern League — page frame. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #060c18; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.stage { width: min(1280px, 100vw); padding: 8px; }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #0b1526;
+  cursor: crosshair;
+}
+.foot {
+  margin: 10px 4px 0;
+  color: #8ea3bd;
+  font-size: 13px;
+  text-align: center;
+}
